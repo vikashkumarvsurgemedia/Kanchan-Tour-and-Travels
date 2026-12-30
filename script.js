@@ -412,7 +412,7 @@ document.addEventListener("DOMContentLoaded", () => {
           else if (id === "fleet") setActiveNav(activeRideId);
         });
       },
-      { threshold: 0.35 }
+      { threshold: 0, rootMargin: "-35% 0px -55% 0px" }
     );
     document.querySelectorAll("[data-section]").forEach((sec) => sectionObserver.observe(sec));
   } else {
