@@ -8,577 +8,406 @@
     name="description"
     content="Kanchan Tour and Travels in Patna, Bihar. From a quick city pickup to a family road trip, find a ride that fits."
   />
-  <meta name="theme-color" content="#08182E" />
+  <meta name="theme-color" content="#051329" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Subtle scroll progress hairline -->
-  <div class="scroll-progress" aria-hidden="true">
-    <span class="scroll-progress__bar" id="scrollProgressBar"></span>
-  </div>
+  <!-- TOP DARK ATMOSPHERIC HERO + OVERLAPPING MAKEMYTRIP-STYLE BOOKING WIDGET -->
+  <header class="mmt-hero" id="home">
+    <div class="mmt-hero__bg" aria-hidden="true">
+      <img src="assets/hero-patna.jpg" alt="" class="mmt-hero__photo" />
+      <div class="mmt-hero__overlay"></div>
+    </div>
 
-  <!-- Top Utility / Brand Header -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="Kanchan Tour and Travels Home">
-        <span class="brand-mark" aria-hidden="true">
+    <!-- Top Navigation Bar -->
+    <div class="container mmt-topbar">
+      <a href="#home" class="mmt-brand" aria-label="Kanchan Tour and Travels Home">
+        <span class="mmt-brand__logo" aria-hidden="true">
           <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="64" height="64" rx="14" fill="#EAF2FA" />
-            <rect x="2.5" y="2.5" width="59" height="59" rx="11.5" stroke="#0B1F3A" stroke-opacity="0.14" stroke-width="1.2" />
-            <text x="32" y="13" text-anchor="middle" fill="#0B1F3A" font-family="Plus Jakarta Sans, sans-serif" font-size="5.3" font-weight="600" letter-spacing="0.4">The Best Cab Service</text>
-            <path d="M21 19V44M21 31.5L36.5 19M27.5 26.5L40 44" stroke="#0B1F3A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M18.5 19H23.5M18.5 44H23.5M37.5 44H42.5" stroke="#E8A838" stroke-width="2" stroke-linecap="round" />
-            <text x="32" y="54.5" text-anchor="middle" fill="#0B1F3A" font-family="Plus Jakarta Sans, sans-serif" font-size="5.4" font-weight="700" letter-spacing="0.7">KANCHAN TRAVELS</text>
+            <rect width="64" height="64" rx="14" fill="#FFFFFF" />
+            <text x="32" y="13" text-anchor="middle" fill="#06224A" font-family="Plus Jakarta Sans, sans-serif" font-size="5.3" font-weight="700" letter-spacing="0.3">The Best Cab Service</text>
+            <path d="M21 19V44M21 31.5L36.5 19M27.5 26.5L40 44" stroke="#06224A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18 19H24M18 44H24M37 44H43" stroke="#008CFF" stroke-width="2.2" stroke-linecap="round" />
+            <text x="32" y="54.5" text-anchor="middle" fill="#06224A" font-family="Plus Jakarta Sans, sans-serif" font-size="5.3" font-weight="800" letter-spacing="0.6">KANCHAN TRAVELS</text>
           </svg>
         </span>
-        <span class="brand-copy">
-          <span class="brand-name">Kanchan Tour and Travels</span>
-          <span class="brand-location">Patna, Bihar</span>
+        <span class="mmt-brand__text">
+          <span class="mmt-brand__name">Kanchan Tour and Travels</span>
+          <span class="mmt-brand__loc">PATNA, BIHAR</span>
         </span>
       </a>
 
-      <div class="header-actions">
-        <a href="#plan-trip" class="btn btn--ghost-dark hide-sm">
-          <span>Enquire on WhatsApp</span>
-        </a>
-        <a href="tel:+917992214102" class="btn btn--primary">
+      <nav class="mmt-topnav" aria-label="Primary links">
+        <a href="#home" class="mmt-topnav__link">Home</a>
+        <a href="#fleet" class="mmt-topnav__link">Choose your ride</a>
+        <a href="#services" class="mmt-topnav__link">Our Services</a>
+      </nav>
+
+      <div class="mmt-topbar__cta">
+        <a href="tel:+917992214102" class="mmt-call-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
           <span>Call to book</span>
-          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a
+          href="https://wa.me/917992214102?text=Hello%20Kanchan%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20enquire%20about%20a%20ride%20in%20Patna."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mmt-wa-pill hide-sm"
+        >
+          <span>Enquire on WhatsApp</span>
         </a>
       </div>
     </div>
 
-    <!-- Navigation Strip matching the 7-tab architecture -->
-    <nav class="site-nav" aria-label="Primary navigation">
-      <div class="container nav-scroll" id="primaryNav">
-        <a href="#home" class="nav-link is-active" data-nav="home">Home</a>
-        <a href="#services" class="nav-link" data-nav="services">Our Services</a>
-        <a href="#fleet" class="nav-link" data-nav="city-sedan" data-ride-trigger="city-sedan">City Sedan</a>
-        <a href="#fleet" class="nav-link" data-nav="family" data-ride-trigger="family">Family</a>
-        <a href="#fleet" class="nav-link" data-nav="xl" data-ride-trigger="xl">XL</a>
-        <a href="#fleet" class="nav-link" data-nav="prime-xl" data-ride-trigger="prime-xl">Prime XL</a>
-        <a href="#fleet" class="nav-link" data-nav="prime-suv" data-ride-trigger="prime-suv">Prime SUV</a>
+    <!-- Hero Headline Block -->
+    <div class="container mmt-hero__copy">
+      <span class="mmt-hero__badge">CAR HIRE / PATNA</span>
+      <h1 class="mmt-hero__title">Your journey starts in Patna.</h1>
+      <p class="mmt-hero__subtitle">
+        From a quick city pickup to a family road trip, find a ride that fits.
+      </p>
+    </div>
+
+    <!-- FLOATING BOOKING WIDGET (Signature MMT Overlap Card) -->
+    <div class="container mmt-widget-wrap">
+      <!-- Floating Top Service Icon Tray -->
+      <div class="mmt-service-tray" role="tablist" aria-label="Our Services">
+        <button type="button" class="mmt-tray-item is-active" data-service="Local rides" role="tab" aria-selected="true">
+          <span class="mmt-tray-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+          </span>
+          <span class="mmt-tray-label">Local rides</span>
+        </button>
+
+        <button type="button" class="mmt-tray-item" data-service="Airport transfers" role="tab" aria-selected="false">
+          <span class="mmt-tray-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+          </span>
+          <span class="mmt-tray-label">Airport transfers</span>
+        </button>
+
+        <button type="button" class="mmt-tray-item" data-service="Railway station pickups" role="tab" aria-selected="false">
+          <span class="mmt-tray-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></svg>
+          </span>
+          <span class="mmt-tray-label">Railway pickups</span>
+        </button>
+
+        <button type="button" class="mmt-tray-item" data-service="Outstation travel" role="tab" aria-selected="false">
+          <span class="mmt-tray-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>
+          </span>
+          <span class="mmt-tray-label">Outstation travel</span>
+        </button>
+
+        <button type="button" class="mmt-tray-item" data-service="Multi-day tours" role="tab" aria-selected="false">
+          <span class="mmt-tray-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <span class="mmt-tray-label">Multi-day tours</span>
+        </button>
+
+        <button type="button" class="mmt-tray-item" data-service="Office and group travel" role="tab" aria-selected="false">
+          <span class="mmt-tray-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span class="mmt-tray-label">Office &amp; group</span>
+        </button>
       </div>
-    </nav>
+
+      <!-- Main White Search Card -->
+      <form class="mmt-search-card" id="mmtBookingForm" novalidate>
+        <div class="mmt-search-top">
+          <span class="mmt-active-service-pill" id="activeServiceBadge">
+            Selected service: <strong>Local rides</strong>
+          </span>
+          <span class="mmt-search-prompt">
+            Tell us your pickup point, travel date and how many people are coming.
+          </span>
+        </div>
+
+        <div class="mmt-input-grid">
+          <label class="mmt-cell mmt-cell--wide">
+            <span class="mmt-cell__label">PICKUP POINT</span>
+            <input
+              type="text"
+              id="pickupInput"
+              class="mmt-cell__input"
+              placeholder="Patna, Bihar"
+              autocomplete="street-address"
+            />
+            <span class="mmt-cell__sub">Enter locality, station or airport</span>
+          </label>
+
+          <label class="mmt-cell">
+            <span class="mmt-cell__label">CHOOSE YOUR RIDE</span>
+            <select id="rideSelect" class="mmt-cell__select">
+              <option value="City Sedan (Dzire)">City Sedan — Dzire</option>
+              <option value="Family (Ertiga)">Family — Ertiga</option>
+              <option value="XL (Innova)">XL — Innova</option>
+              <option value="Prime XL (Innova Crysta)">Prime XL — Innova Crysta</option>
+              <option value="Prime SUV (Fortuner)">Prime SUV — Fortuner</option>
+            </select>
+            <span class="mmt-cell__sub" id="rideSubLabel">Sedan · Quick trips across town</span>
+          </label>
+
+          <label class="mmt-cell">
+            <span class="mmt-cell__label">TRAVEL DATE</span>
+            <input type="date" id="dateInput" class="mmt-cell__input mmt-cell__date" />
+            <span class="mmt-cell__sub" id="dateSubLabel">Select your journey date</span>
+          </label>
+
+          <label class="mmt-cell mmt-cell--narrow">
+            <span class="mmt-cell__label">PEOPLE</span>
+            <input
+              type="number"
+              id="peopleInput"
+              class="mmt-cell__input"
+              min="1"
+              max="30"
+              placeholder="4"
+            />
+            <span class="mmt-cell__sub">Travellers</span>
+          </label>
+        </div>
+
+        <!-- Quick Fleet Chips -->
+        <div class="mmt-quick-row">
+          <span class="mmt-quick-row__label">Quick pick ride:</span>
+          <div class="mmt-chip-group" id="widgetRideChips">
+            <button type="button" class="mmt-chip is-active" data-ride="city-sedan">City Sedan · Dzire</button>
+            <button type="button" class="mmt-chip" data-ride="family">Family · Ertiga</button>
+            <button type="button" class="mmt-chip" data-ride="xl">XL · Innova</button>
+            <button type="button" class="mmt-chip" data-ride="prime-xl">Prime XL · Innova Crysta</button>
+            <button type="button" class="mmt-chip" data-ride="prime-suv">Prime SUV · Fortuner</button>
+          </div>
+        </div>
+
+        <!-- Iconic Jutting Electric-Blue CTA Button -->
+        <div class="mmt-submit-wrap">
+          <button type="submit" class="mmt-primary-cta">
+            <span>ENQUIRE ON WHATSAPP</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+      </form>
+    </div>
   </header>
 
-  <main>
-    <!-- SECTION 1: HERO -->
-    <section class="hero" id="home" data-section="home">
-      <div class="hero-backdrop" aria-hidden="true">
-        <div class="hero-glow"></div>
-        <div class="hero-grid-pattern"></div>
-      </div>
-
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <p class="eyebrow">CAR HIRE / PATNA</p>
-          <h1 class="hero-title">
-            Your journey<br />
-            starts in Patna.
-          </h1>
-          <p class="hero-subtitle">
-            From a quick city pickup to a family road trip, find a ride that fits.
-          </p>
-
-          <div class="hero-cta-row">
-            <a href="#services" class="btn btn--dark btn--lg">
-              <span>Our Services</span>
-              <span class="arrow" aria-hidden="true">&rarr;</span>
-            </a>
-            <a href="#fleet" class="btn btn--outline-dark btn--lg">
-              <span>Choose your ride</span>
-              <span class="arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal reveal--delay-1" aria-hidden="true">
-          <!-- Atmospheric Patna waterfront bridge + golden sun + sedan scene -->
-          <div class="hero-scene-card">
-            <svg class="hero-svg" viewBox="0 0 640 440" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="skyGrad" x1="320" y1="0" x2="320" y2="350" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#DDEAF7" />
-                  <stop offset="72%" stop-color="#CBE0F4" />
-                  <stop offset="100%" stop-color="#B9D4EE" />
-                </linearGradient>
-                <radialGradient id="sunHalo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(432 140) rotate(90) scale(135)">
-                  <stop offset="0%" stop-color="#FFD16B" stop-opacity="0.72" />
-                  <stop offset="60%" stop-color="#F6B948" stop-opacity="0.24" />
-                  <stop offset="100%" stop-color="#F6B948" stop-opacity="0" />
-                </radialGradient>
-                <linearGradient id="sunBody" x1="432" y1="68" x2="432" y2="212" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#FFD878" />
-                  <stop offset="100%" stop-color="#F2AE39" />
-                </linearGradient>
-                <linearGradient id="waterGrad" x1="320" y1="268" x2="320" y2="368" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#87B1D6" stop-opacity="0.55" />
-                  <stop offset="100%" stop-color="#4A77A2" stop-opacity="0.65" />
-                </linearGradient>
-                <linearGradient id="roadGrad" x1="0" y1="348" x2="640" y2="440" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#0A1E38" />
-                  <stop offset="100%" stop-color="#061224" />
-                </linearGradient>
-                <linearGradient id="sedanPaint" x1="160" y1="210" x2="470" y2="325" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#FFFFFF" />
-                  <stop offset="65%" stop-color="#F4F7FB" />
-                  <stop offset="100%" stop-color="#DFE8F2" />
-                </linearGradient>
-              </defs>
-
-              <!-- Sky -->
-              <rect width="640" height="368" rx="24" fill="url(#skyGrad)" />
-              <circle cx="432" cy="140" r="135" fill="url(#sunHalo)" />
-              <circle cx="432" cy="140" r="68" fill="url(#sunBody)" />
-
-              <!-- Distant city skyline / river horizon -->
-              <g opacity="0.24" fill="#1C4673">
-                <rect x="26" y="216" width="24" height="54" rx="2" />
-                <rect x="54" y="198" width="20" height="72" rx="2" />
-                <rect x="78" y="224" width="28" height="46" rx="2" />
-                <rect x="114" y="212" width="18" height="58" rx="2" />
-                <rect x="334" y="220" width="22" height="50" rx="2" />
-                <rect x="362" y="206" width="26" height="64" rx="2" />
-                <rect x="530" y="212" width="26" height="58" rx="2" />
-                <rect x="562" y="194" width="22" height="76" rx="2" />
-              </g>
-
-              <!-- Water surface -->
-              <path d="M0 268H640V365H0V268Z" fill="url(#waterGrad)" />
-              <path d="M68 286H172M248 296H342M418 284H520M128 314H238M364 316H478" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round" />
-
-              <!-- Cable-stayed bridge towers & stays -->
-              <g stroke="#102C50" stroke-linecap="round">
-                <!-- Left tower -->
-                <path d="M188 124L180 278M204 124L212 278" stroke-width="4.5" />
-                <line x1="184" y1="158" x2="208" y2="158" stroke-width="3" />
-                <line x1="182" y1="205" x2="210" y2="205" stroke-width="3" />
-                <!-- Right tower -->
-                <path d="M494 108L486 278M510 108L518 278" stroke-width="4.5" />
-                <line x1="490" y1="146" x2="514" y2="146" stroke-width="3" />
-                <line x1="488" y1="196" x2="516" y2="196" stroke-width="3" />
-                <!-- Bridge deck -->
-                <line x1="0" y1="274" x2="640" y2="274" stroke-width="5" />
-              </g>
-              <!-- Bridge cables -->
-              <g stroke="#102C50" stroke-opacity="0.58" stroke-width="1.4">
-                <line x1="188" y1="128" x2="56" y2="272" />
-                <line x1="188" y1="128" x2="96" y2="272" />
-                <line x1="188" y1="128" x2="136" y2="272" />
-                <line x1="204" y1="128" x2="248" y2="272" />
-                <line x1="204" y1="128" x2="288" y2="272" />
-                <line x1="204" y1="128" x2="328" y2="272" />
-
-                <line x1="494" y1="112" x2="368" y2="272" />
-                <line x1="494" y1="112" x2="408" y2="272" />
-                <line x1="494" y1="112" x2="448" y2="272" />
-                <line x1="510" y1="112" x2="554" y2="272" />
-                <line x1="510" y1="112" x2="594" y2="272" />
-                <line x1="510" y1="112" x2="632" y2="272" />
-              </g>
-
-              <!-- Birds -->
-              <g stroke="#102C50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72">
-                <path d="M276 86C280 82 284 82 287 86C290 82 294 82 298 86" />
-                <path d="M308 110C311 107 314 107 317 110C320 107 323 107 326 110" />
-                <path d="M558 80C562 76 565 76 568 80C571 76 574 76 578 80" />
-              </g>
-
-              <!-- Road -->
-              <path d="M0 356L640 330V440H0V356Z" fill="url(#roadGrad)" />
-              <line x1="0" y1="356" x2="640" y2="330" stroke="#E8A838" stroke-opacity="0.35" stroke-width="1.5" />
-              <g stroke="#F5BA45" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="28 32" opacity="0.88">
-                <line x1="20" y1="396" x2="630" y2="371" />
-              </g>
-
-              <!-- Hero Sedan (animated glide group) -->
-              <g class="hero-car-glide">
-                <!-- Ground shadow -->
-                <ellipse cx="338" cy="348" rx="176" ry="12" fill="#061224" fill-opacity="0.36" />
-                <!-- Car body -->
-                <path d="M168 318C168 303 176 289 194 285L244 276L278 242C284 236 294 232 306 232H404C419 232 431 238 441 248L474 276L502 282C514 285 522 294 522 307V324C522 330 517 335 511 335H180C173 335 168 328 168 318Z" fill="url(#sedanPaint)" stroke="#0B1F3A" stroke-width="2.5" />
-                <!-- Cabin windows -->
-                <path d="M258 276L286 247C290 243 296 241 304 241H344V276H258Z" fill="#0B1F3A" />
-                <path d="M354 241H402C412 241 420 244 427 251L452 276H354V241Z" fill="#0B1F3A" />
-                <!-- Subtle glass highlight -->
-                <path d="M274 270L295 248H314L296 270H274Z" fill="#FFFFFF" fill-opacity="0.16" />
-                <path d="M366 248H394L378 270H360L366 248Z" fill="#FFFFFF" fill-opacity="0.14" />
-                <!-- Door handles & character line -->
-                <line x1="205" y1="296" x2="492" y2="296" stroke="#CBD8E8" stroke-width="1.8" />
-                <rect x="314" y="287" width="16" height="4" rx="2" fill="#0B1F3A" fill-opacity="0.7" />
-                <rect x="394" y="287" width="16" height="4" rx="2" fill="#0B1F3A" fill-opacity="0.7" />
-                <!-- Headlight & taillight -->
-                <path d="M170 299H187C189 299 191 301 191 304V308C191 310 189 311 186 311H169V299Z" fill="#FFD16B" />
-                <path d="M506 294H520V307H508C506 307 505 305 505 303V296C505 295 505.5 294 506 294Z" fill="#E35D4F" />
-                <!-- Wheel wells -->
-                <circle cx="238" cy="332" r="30" fill="#071528" />
-                <circle cx="450" cy="332" r="30" fill="#071528" />
-                <!-- Tires & rims -->
-                <circle cx="238" cy="332" r="24" fill="#102542" stroke="#08162B" stroke-width="3" />
-                <circle cx="238" cy="332" r="13" fill="#E8F0F8" />
-                <circle cx="238" cy="332" r="5" fill="#0B1F3A" />
-                <circle cx="450" cy="332" r="24" fill="#102542" stroke="#08162B" stroke-width="3" />
-                <circle cx="450" cy="332" r="13" fill="#E8F0F8" />
-                <circle cx="450" cy="332" r="5" fill="#0B1F3A" />
-              </g>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 2: CHOOSE YOUR RIDE + INTERACTIVE FLEET EXPLORER -->
-    <section class="section fleet-section" id="fleet" data-section="fleet">
+  <main class="mmt-main">
+    <!-- SECTION 1: CHOOSE YOUR RIDE (MMT Elevated Cards with Real Vehicle Photos) -->
+    <section class="mmt-section" id="fleet">
       <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <p class="eyebrow">CHOOSE YOUR RIDE</p>
-            <h2 class="section-title">Choose your ride</h2>
+        <div class="mmt-panel">
+          <div class="mmt-section-head">
+            <div>
+              <span class="mmt-kicker">CHOOSE YOUR RIDE</span>
+              <h2 class="mmt-h2">Find a ride that fits</h2>
+              <p class="mmt-sub">Tap a ride to explore it, or book straight on WhatsApp.</p>
+            </div>
+
+            <div class="mmt-filter-tabs" role="tablist" aria-label="Filter vehicle category">
+              <button type="button" class="mmt-filter-tab is-active" data-ride-tab="city-sedan">City Sedan</button>
+              <button type="button" class="mmt-filter-tab" data-ride-tab="family">Family</button>
+              <button type="button" class="mmt-filter-tab" data-ride-tab="xl">XL</button>
+              <button type="button" class="mmt-filter-tab" data-ride-tab="prime-xl">Prime XL</button>
+              <button type="button" class="mmt-filter-tab" data-ride-tab="prime-suv">Prime SUV</button>
+            </div>
           </div>
-          <p class="section-note">Tap a ride to explore it</p>
-        </div>
 
-        <!-- 5-Tier Ride Selector List (from Page 1) -->
-        <div class="ride-selector-list reveal" role="tablist" aria-label="Choose your ride">
-          <button
-            type="button"
-            class="ride-row is-active"
-            role="tab"
-            aria-selected="true"
-            aria-controls="rideDetailPanel"
-            data-ride="city-sedan"
-          >
-            <span class="ride-row__thumb" aria-hidden="true" data-thumb="city-sedan"></span>
-            <span class="ride-row__meta">
-              <strong class="ride-row__name">City Sedan</strong>
-              <span class="ride-row__type">Sedan</span>
-            </span>
-            <span class="ride-row__tagline">Quick trips across town</span>
-            <span class="ride-row__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+          <!-- Featured Active Ride Spotlight -->
+          <div class="mmt-spotlight" id="rideSpotlight">
+            <div class="mmt-spotlight__media">
+              <img id="spotImg" src="assets/car-dzire.jpg" alt="Dzire — City Sedan" />
+              <span class="mmt-spotlight__badge" id="spotCategory">SEDAN</span>
+            </div>
 
-          <button
-            type="button"
-            class="ride-row"
-            role="tab"
-            aria-selected="false"
-            aria-controls="rideDetailPanel"
-            data-ride="family"
-          >
-            <span class="ride-row__thumb" aria-hidden="true" data-thumb="family"></span>
-            <span class="ride-row__meta">
-              <strong class="ride-row__name">Family</strong>
-              <span class="ride-row__type">Compact MPV</span>
-            </span>
-            <span class="ride-row__tagline">Everyday family outings</span>
-            <span class="ride-row__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+            <div class="mmt-spotlight__content">
+              <div class="mmt-spotlight__top">
+                <div>
+                  <span class="mmt-featured-tag">Featured vehicle: <strong id="spotVehicle">Dzire</strong></span>
+                  <h3 class="mmt-spotlight__title" id="spotTitle">City Sedan</h3>
+                  <p class="mmt-spotlight__tagline" id="spotHeadline">A meeting across town? <span id="spotSubcopy">Get from your doorstep to your next appointment.</span></p>
+                </div>
+              </div>
 
-          <button
-            type="button"
-            class="ride-row"
-            role="tab"
-            aria-selected="false"
-            aria-controls="rideDetailPanel"
-            data-ride="xl"
-          >
-            <span class="ride-row__thumb" aria-hidden="true" data-thumb="xl"></span>
-            <span class="ride-row__meta">
-              <strong class="ride-row__name">XL</strong>
-              <span class="ride-row__type">Large MPV</span>
-            </span>
-            <span class="ride-row__tagline">Group trips and longer routes</span>
-            <span class="ride-row__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+              <div class="mmt-usecases" id="spotUseCases">
+                <!-- Populated by script.js -->
+              </div>
 
-          <button
-            type="button"
-            class="ride-row"
-            role="tab"
-            aria-selected="false"
-            aria-controls="rideDetailPanel"
-            data-ride="prime-xl"
-          >
-            <span class="ride-row__thumb" aria-hidden="true" data-thumb="prime-xl"></span>
-            <span class="ride-row__meta">
-              <strong class="ride-row__name">Prime XL</strong>
-              <span class="ride-row__type">Premium MPV</span>
-            </span>
-            <span class="ride-row__tagline">Extra comfort on long drives</span>
-            <span class="ride-row__arrow" aria-hidden="true">&rarr;</span>
-          </button>
-
-          <button
-            type="button"
-            class="ride-row"
-            role="tab"
-            aria-selected="false"
-            aria-controls="rideDetailPanel"
-            data-ride="prime-suv"
-          >
-            <span class="ride-row__thumb" aria-hidden="true" data-thumb="prime-suv"></span>
-            <span class="ride-row__meta">
-              <strong class="ride-row__name">Prime SUV</strong>
-              <span class="ride-row__type">SUV</span>
-            </span>
-            <span class="ride-row__tagline">A higher view of the road</span>
-            <span class="ride-row__arrow" aria-hidden="true">&rarr;</span>
-          </button>
-        </div>
-
-        <!-- Active Ride Spotlight (Replaces Pages 3–7 seamlessly) -->
-        <article
-          class="ride-spotlight reveal"
-          id="rideDetailPanel"
-          role="tabpanel"
-          aria-live="polite"
-        >
-          <div class="ride-spotlight__banner">
-            <div class="ride-spotlight__info">
-              <p class="eyebrow" id="rideCategoryLabel">SEDAN</p>
-              <h3 class="ride-spotlight__title" id="rideTitle">City Sedan</h3>
-              <div class="ride-spotlight__vehicle">
-                <span class="featured-label">Featured vehicle</span>
-                <strong class="featured-name" id="rideFeaturedVehicle">Dzire</strong>
+              <div class="mmt-spotlight__footer">
+                <p class="mmt-prompt-line">
+                  Tell us your pickup point, travel date and how many people are coming.
+                </p>
+                <div class="mmt-spotlight__actions">
+                  <button type="button" class="mmt-btn-blue" id="spotSelectBtn">
+                    <span>Book This Ride on WhatsApp</span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </button>
+                  <button type="button" class="mmt-btn-outline" id="spotNextBtn">
+                    <span>Next ride: <strong id="spotNextLabel">Family</strong></span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </button>
+                </div>
               </div>
             </div>
-
-            <div class="ride-spotlight__art" id="rideVehicleArt" aria-hidden="true">
-              <!-- Populated dynamically with crisp vehicle SVG -->
-            </div>
           </div>
 
-          <div class="ride-spotlight__body">
-            <div class="ride-spotlight__intro">
-              <h4 class="ride-spotlight__headline" id="rideHeadline">A meeting across town?</h4>
-              <p class="ride-spotlight__subcopy" id="rideSubcopy">
-                Get from your doorstep to your next appointment.
-              </p>
-            </div>
-
-            <div class="use-case-grid" id="rideUseCases">
-              <!-- 3 use-case cards rendered dynamically -->
-            </div>
-
-            <div class="ride-spotlight__prompt-bar">
-              <p class="ride-prompt-text">
-                Tell us your pickup point, travel date and how many people are coming.
-              </p>
-              <a
-                href="#plan-trip"
-                class="btn btn--mint"
-                id="rideEnquireBtn"
-              >
-                <span>Enquire for City Sedan</span>
-                <span class="arrow" aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
-
-            <div class="ride-spotlight__pager">
-              <a href="#fleet" class="btn btn--soft" id="allRidesBtn">
-                <span aria-hidden="true">&larr;</span>
-                <span>All rides</span>
-              </a>
-              <button type="button" class="btn btn--primary" id="nextRideBtn">
-                <span>Next ride &nbsp;/&nbsp; <span id="nextRideLabel">Family</span></span>
-                <span class="arrow" aria-hidden="true">&rarr;</span>
-              </button>
-            </div>
+          <!-- All 5 Rides Visual Comparison Grid -->
+          <div class="mmt-fleet-grid" id="fleetGrid">
+            <!-- Cards injected cleanly by script.js -->
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 3: OUR SERVICES (Page 2) -->
-    <section class="section services-section" id="services" data-section="services">
+    <!-- SECTION 2: OUR SERVICES (MMT Offering Cards Grid) -->
+    <section class="mmt-section mmt-section--tight-top" id="services">
       <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <p class="eyebrow">OUR SERVICES</p>
-            <h2 class="section-title">Where are you headed?</h2>
-            <p class="section-lead">
-              Tap a service to start a WhatsApp enquiry, or choose a ride above.
-            </p>
+        <div class="mmt-panel">
+          <div class="mmt-section-head">
+            <div>
+              <span class="mmt-kicker">OUR SERVICES</span>
+              <h2 class="mmt-h2">Where are you headed?</h2>
+              <p class="mmt-sub">Tap a service to start a WhatsApp enquiry, or choose a ride above.</p>
+            </div>
+            <a href="tel:+917992214102" class="mmt-link-action">
+              <span>Call +91 79922 14102</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
-        </div>
 
-        <div class="services-grid">
-          <button type="button" class="service-card reveal" data-service="Local rides">
-            <span class="service-card__num">01</span>
-            <span class="service-card__body">
-              <strong class="service-card__title">Local rides</strong>
-              <span class="service-card__desc">
+          <div class="mmt-services-grid">
+            <button type="button" class="mmt-service-card" data-service-card="Local rides">
+              <div class="mmt-service-card__head">
+                <span class="mmt-service-num">01</span>
+                <span class="mmt-service-pill">Patna City</span>
+              </div>
+              <h3 class="mmt-service-card__title">Local rides</h3>
+              <p class="mmt-service-card__desc">
                 From your front door to appointments, shops and family visits.
-              </span>
-            </span>
-            <span class="service-card__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+              </p>
+              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
+            </button>
 
-          <button type="button" class="service-card reveal" data-service="Airport transfers">
-            <span class="service-card__num">02</span>
-            <span class="service-card__body">
-              <strong class="service-card__title">Airport transfers</strong>
-              <span class="service-card__desc">
+            <button type="button" class="mmt-service-card" data-service-card="Airport transfers">
+              <div class="mmt-service-card__head">
+                <span class="mmt-service-num">02</span>
+                <span class="mmt-service-pill">Flight Pickups</span>
+              </div>
+              <h3 class="mmt-service-card__title">Airport transfers</h3>
+              <p class="mmt-service-card__desc">
                 Plan a pickup around your flight and leave room for your bags.
-              </span>
-            </span>
-            <span class="service-card__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+              </p>
+              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
+            </button>
 
-          <button type="button" class="service-card reveal" data-service="Railway station pickups">
-            <span class="service-card__num">03</span>
-            <span class="service-card__body">
-              <strong class="service-card__title">Railway station pickups</strong>
-              <span class="service-card__desc">
+            <button type="button" class="mmt-service-card" data-service-card="Railway station pickups">
+              <div class="mmt-service-card__head">
+                <span class="mmt-service-num">03</span>
+                <span class="mmt-service-pill">Train Arrivals</span>
+              </div>
+              <h3 class="mmt-service-card__title">Railway station pickups</h3>
+              <p class="mmt-service-card__desc">
                 Step off the train and head straight to your destination.
-              </span>
-            </span>
-            <span class="service-card__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+              </p>
+              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
+            </button>
 
-          <button type="button" class="service-card reveal" data-service="Outstation travel">
-            <span class="service-card__num">04</span>
-            <span class="service-card__body">
-              <strong class="service-card__title">Outstation travel</strong>
-              <span class="service-card__desc">
+            <button type="button" class="mmt-service-card" data-service-card="Outstation travel">
+              <div class="mmt-service-card__head">
+                <span class="mmt-service-num">04</span>
+                <span class="mmt-service-pill">One-Way / Return</span>
+              </div>
+              <h3 class="mmt-service-card__title">Outstation travel</h3>
+              <p class="mmt-service-card__desc">
                 Explore Bihar and beyond on a one-way or return journey.
-              </span>
-            </span>
-            <span class="service-card__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+              </p>
+              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
+            </button>
 
-          <button type="button" class="service-card reveal" data-service="Multi-day tours">
-            <span class="service-card__num">05</span>
-            <span class="service-card__body">
-              <strong class="service-card__title">Multi-day tours</strong>
-              <span class="service-card__desc">
+            <button type="button" class="mmt-service-card" data-service-card="Multi-day tours">
+              <div class="mmt-service-card__head">
+                <span class="mmt-service-num">05</span>
+                <span class="mmt-service-pill">Custom Stops</span>
+              </div>
+              <h3 class="mmt-service-card__title">Multi-day tours</h3>
+              <p class="mmt-service-card__desc">
                 Add the stops you want and set your own pace.
-              </span>
-            </span>
-            <span class="service-card__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+              </p>
+              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
+            </button>
 
-          <button type="button" class="service-card reveal" data-service="Office and group travel">
-            <span class="service-card__num">06</span>
-            <span class="service-card__body">
-              <strong class="service-card__title">Office and group travel</strong>
-              <span class="service-card__desc">
+            <button type="button" class="mmt-service-card" data-service-card="Office and group travel">
+              <div class="mmt-service-card__head">
+                <span class="mmt-service-num">06</span>
+                <span class="mmt-service-pill">Team Travel</span>
+              </div>
+              <h3 class="mmt-service-card__title">Office and group travel</h3>
+              <p class="mmt-service-card__desc">
                 Bring colleagues together for meetings, events and field visits.
-              </span>
-            </span>
-            <span class="service-card__arrow" aria-hidden="true">&rarr;</span>
-          </button>
+              </p>
+              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- SECTION 4: READY TO PLAN YOUR TRIP & FOOTER -->
-  <footer class="site-footer" id="plan-trip" data-section="plan-trip">
+  <!-- DARK MAKEMYTRIP-STYLE FOOTER -->
+  <footer class="mmt-footer">
     <div class="container">
-      <div class="planner-box reveal">
-        <div class="planner-box__header">
-          <div>
-            <p class="eyebrow eyebrow--gold">PATNA, BIHAR</p>
-            <h2 class="footer-title">Ready to plan your trip?</h2>
-            <p class="footer-prompt">
-              Tell us your pickup point, travel date and how many people are coming.
-            </p>
-          </div>
-          <div class="footer-direct">
-            <a href="tel:+917992214102" class="footer-phone">+91 79922 14102</a>
-            <span class="footer-city">Patna, Bihar</span>
-          </div>
+      <div class="mmt-footer__card">
+        <div>
+          <span class="mmt-footer__kicker">KANCHAN TOUR AND TRAVELS · PATNA, BIHAR</span>
+          <h2 class="mmt-footer__title">Ready to plan your trip?</h2>
+          <p class="mmt-footer__sub">
+            Tell us your pickup point, travel date and how many people are coming.
+          </p>
         </div>
 
-        <form class="trip-form" id="whatsappTripForm" novalidate>
-          <div class="trip-form__fields">
-            <label class="field">
-              <span class="field__label">Pickup point</span>
-              <input
-                type="text"
-                name="pickup"
-                id="pickupInput"
-                placeholder="e.g. Patna Airport, Patna Junction, Boring Road"
-                autocomplete="street-address"
-              />
-            </label>
-
-            <label class="field">
-              <span class="field__label">Travel date</span>
-              <input type="date" name="date" id="dateInput" />
-            </label>
-
-            <label class="field">
-              <span class="field__label">How many people</span>
-              <input
-                type="number"
-                name="people"
-                id="peopleInput"
-                min="1"
-                max="30"
-                placeholder="e.g. 4"
-              />
-            </label>
-
-            <label class="field">
-              <span class="field__label">Ride or service</span>
-              <select name="rideOrService" id="rideServiceSelect">
-                <option value="City Sedan (Dzire)">City Sedan — Dzire</option>
-                <option value="Family (Ertiga)">Family — Ertiga</option>
-                <option value="XL (Innova)">XL — Innova</option>
-                <option value="Prime XL (Innova Crysta)">Prime XL — Innova Crysta</option>
-                <option value="Prime SUV (Fortuner)">Prime SUV — Fortuner</option>
-                <option value="Local rides">Service — Local rides</option>
-                <option value="Airport transfers">Service — Airport transfers</option>
-                <option value="Railway station pickups">Service — Railway station pickups</option>
-                <option value="Outstation travel">Service — Outstation travel</option>
-                <option value="Multi-day tours">Service — Multi-day tours</option>
-                <option value="Office and group travel">Service — Office and group travel</option>
-              </select>
-            </label>
-          </div>
-
-          <div class="trip-form__actions">
-            <button type="submit" class="btn btn--mint btn--lg">
-              <span>Enquire on WhatsApp</span>
-              <span class="arrow" aria-hidden="true">&rarr;</span>
-            </button>
-            <a href="tel:+917992214102" class="btn btn--ghost-light btn--lg">
-              <span>Call to book</span>
-              <span class="arrow" aria-hidden="true">&rarr;</span>
+        <div class="mmt-footer__actions">
+          <a href="tel:+917992214102" class="mmt-footer__phone">+91 79922 14102</a>
+          <div class="mmt-footer__btns">
+            <a href="tel:+917992214102" class="mmt-btn-light">Call to book &rarr;</a>
+            <a
+              href="https://wa.me/917992214102?text=Hello%20Kanchan%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20enquire%20about%20a%20ride%20in%20Patna."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mmt-btn-wa"
+            >
+              Enquire on WhatsApp &rarr;
             </a>
           </div>
-        </form>
+        </div>
       </div>
 
-      <div class="footer-bottom">
+      <div class="mmt-footer__bottom">
         <span>Kanchan Tour and Travels &middot; Patna, Bihar</span>
-        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+        <a href="#home">Back to top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- Sticky Mobile Thumb-Zone Bar -->
+  <!-- Sticky Mobile Thumb Bar -->
   <div class="mobile-sticky-bar" aria-label="Quick contact actions">
-    <a href="tel:+917992214102" class="mobile-bar-btn mobile-bar-btn--call">
-      <span>Call to book</span>
-    </a>
+    <a href="tel:+917992214102" class="mobile-bar-btn mobile-bar-btn--call">Call to book</a>
     <a
       href="https://wa.me/917992214102?text=Hello%20Kanchan%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20enquire%20about%20a%20ride%20in%20Patna."
       target="_blank"
       rel="noopener noreferrer"
       class="mobile-bar-btn mobile-bar-btn--wa"
-      id="mobileWaQuickBtn"
     >
-      <span>Enquire on WhatsApp</span>
+      Enquire on WhatsApp
     </a>
   </div>
 
