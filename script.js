@@ -152,92 +152,92 @@ function buildWhatsAppUrl({ service, ride, pickup, date, people }) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  const trayItems = Array.from(document.querySelectorAll(".mmt-tray-item"));
-  const activeServiceBadge = document.getElementById("activeServiceBadge");
-  const bookingForm = document.getElementById("mmtBookingForm");
+  const header = document.getElementById("top");
+  const navLinks = Array.from(document.querySelectorAll(".lux-nav__link"));
+  const scrollProgressBar = document.getElementById("scrollProgressBar");
+
+  const conciergeForm = document.getElementById("conciergeForm");
+  const servicePills = Array.from(document.querySelectorAll(".lux-svc-pill"));
   const pickupInput = document.getElementById("pickupInput");
-  const rideSelect = document.getElementById("rideSelect");
-  const rideSubLabel = document.getElementById("rideSubLabel");
   const dateInput = document.getElementById("dateInput");
-  const dateSubLabel = document.getElementById("dateSubLabel");
   const peopleInput = document.getElementById("peopleInput");
+  const rideSelect = document.getElementById("rideSelect");
+  const jumpRidePills = Array.from(document.querySelectorAll("[data-jump-ride]"));
 
-  const widgetChips = Array.from(document.querySelectorAll("#widgetRideChips .mmt-chip"));
-  const filterTabs = Array.from(document.querySelectorAll(".mmt-filter-tab"));
-  const fleetGrid = document.getElementById("fleetGrid");
-
+  const tierItems = Array.from(document.querySelectorAll(".lux-tier-item"));
+  const fleetGallery = document.getElementById("fleetGallery");
+  const rideSpotlight = document.getElementById("rideSpotlight");
   const spotImg = document.getElementById("spotImg");
   const spotCategory = document.getElementById("spotCategory");
   const spotVehicle = document.getElementById("spotVehicle");
   const spotTitle = document.getElementById("spotTitle");
   const spotHeadline = document.getElementById("spotHeadline");
   const spotUseCases = document.getElementById("spotUseCases");
-  const spotSelectBtn = document.getElementById("spotSelectBtn");
   const spotNextBtn = document.getElementById("spotNextBtn");
   const spotNextLabel = document.getElementById("spotNextLabel");
+  const spotEnquireBtn = document.getElementById("spotEnquireBtn");
 
-  const serviceCards = Array.from(document.querySelectorAll(".mmt-service-card"));
+  const serviceCards = Array.from(document.querySelectorAll(".lux-service-card"));
 
   let activeService = "Local rides";
   let activeRideId = "city-sedan";
 
   function setActiveService(serviceName) {
     activeService = serviceName;
-    trayItems.forEach((item) => {
-      const match = item.dataset.service === serviceName;
-      item.classList.toggle("is-active", match);
-      item.setAttribute("aria-selected", String(match));
+    servicePills.forEach((pill) => {
+      const active = pill.dataset.service === serviceName;
+      pill.classList.toggle("is-active", active);
+      pill.setAttribute("aria-selected", String(active));
     });
-    if (activeServiceBadge) {
-      activeServiceBadge.innerHTML = `Selected service: <strong>${serviceName}</strong>`;
-    }
   }
 
-  function renderFleetGrid() {
-    fleetGrid.innerHTML = RIDES.map(
+  function renderGallery() {
+    fleetGallery.innerHTML = RIDES.map(
       (ride) => `
         <button
           type="button"
-          class="mmt-car-card ${ride.id === activeRideId ? "is-active" : ""}"
-          data-fleet-card="${ride.id}"
+          class="lux-gallery-card ${ride.id === activeRideId ? "is-active" : ""}"
+          data-gallery-ride="${ride.id}"
         >
-          <div class="mmt-car-card__img">
+          <div class="lux-gallery-card__img">
             <img src="${ride.image}" alt="${ride.featuredVehicle} - ${ride.title}" loading="lazy" />
-            <span class="mmt-car-card__cat">${ride.category}</span>
           </div>
-          <div class="mmt-car-card__body">
-            <span class="mmt-car-card__title">${ride.title}</span>
-            <span class="mmt-car-card__model">Featured: ${ride.featuredVehicle}</span>
-            <span class="mmt-car-card__tag">${ride.tagline}</span>
+          <div class="lux-gallery-card__body">
+            <span class="lux-gallery-card__cat">${ride.category}</span>
+            <strong class="lux-gallery-card__name">${ride.title}</strong>
+            <span class="lux-gallery-card__model">${ride.featuredVehicle}</span>
           </div>
         </button>
       `
     ).join("");
 
-    fleetGrid.querySelectorAll("[data-fleet-card]").forEach((card) => {
+    fleetGallery.querySelectorAll("[data-gallery-ride]").forEach((card) => {
       card.addEventListener("click", () => {
-        setActiveRide(card.dataset.fleetCard);
+        setActiveRide(card.dataset.galleryRide, true);
       });
     });
   }
 
-  function setActiveRide(rideId) {
+  function setActiveRide(rideId, animate = true) {
     const ride = RIDES.find((r) => r.id === rideId) || RIDES[0];
     activeRideId = ride.id;
 
-    // Sync select & helper text inside booking widget
-    rideSelect.value = ride.selectValue;
-    rideSubLabel.textContent = `${ride.category} · ${ride.tagline}`;
+    if (rideSelect) {
+      rideSelect.value = ride.selectValue;
+    }
 
-    // Sync chips, tabs, and grid highlight
-    widgetChips.forEach((chip) => {
-      chip.classList.toggle("is-active", chip.dataset.ride === ride.id);
-    });
-    filterTabs.forEach((tab) => {
-      tab.classList.toggle("is-active", tab.dataset.rideTab === ride.id);
+    tierItems.forEach((item) => {
+      const active = item.dataset.ride === ride.id;
+      item.classList.toggle("is-active", active);
+      item.setAttribute("aria-selected", String(active));
     });
 
-    // Update spotlight
+    if (animate) {
+      rideSpotlight.classList.remove("is-switching");
+      void rideSpotlight.offsetWidth;
+      rideSpotlight.classList.add("is-switching");
+    }
+
     spotImg.src = ride.image;
     spotImg.alt = `${ride.featuredVehicle} — ${ride.title}`;
     spotCategory.textContent = ride.category;
@@ -249,7 +249,7 @@ document.addEventListener("DOMContentLoaded", () => {
     spotUseCases.innerHTML = ride.useCases
       .map(
         (u) => `
-          <div class="mmt-usecase">
+          <div class="lux-usecase">
             <strong>${u.title}</strong>
             <p>${u.desc}</p>
           </div>
@@ -257,59 +257,45 @@ document.addEventListener("DOMContentLoaded", () => {
       )
       .join("");
 
-    renderFleetGrid();
+    renderGallery();
   }
 
-  // Service tray clicks
-  trayItems.forEach((item) => {
+  // Service pill interactions
+  servicePills.forEach((pill) => {
+    pill.addEventListener("click", () => {
+      setActiveService(pill.dataset.service);
+    });
+  });
+
+  // Hero quick-jump fleet pills
+  jumpRidePills.forEach((pill) => {
+    pill.addEventListener("click", () => {
+      setActiveRide(pill.dataset.jumpRide, true);
+      document.getElementById("fleet").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+
+  // Tier rail interactions
+  tierItems.forEach((item) => {
     item.addEventListener("click", () => {
-      setActiveService(item.dataset.service);
+      setActiveRide(item.dataset.ride, true);
     });
   });
 
-  // Quick chips in widget
-  widgetChips.forEach((chip) => {
-    chip.addEventListener("click", () => {
-      setActiveRide(chip.dataset.ride);
-    });
-  });
-
-  // Select dropdown change syncs back to spotlight & grid
+  // Select change in concierge card syncs fleet spotlight
   rideSelect.addEventListener("change", () => {
     const matched = RIDES.find((r) => r.selectValue === rideSelect.value);
-    if (matched) setActiveRide(matched.id);
+    if (matched) setActiveRide(matched.id, true);
   });
 
-  // Date label polish
-  dateInput.addEventListener("change", () => {
-    if (dateInput.value) {
-      const parsed = new Date(`${dateInput.value}T00:00:00`);
-      dateSubLabel.textContent = parsed.toLocaleDateString("en-IN", {
-        weekday: "short",
-        day: "numeric",
-        month: "short",
-        year: "numeric"
-      });
-    } else {
-      dateSubLabel.textContent = "Select your journey date";
-    }
-  });
-
-  // Fleet section filter tabs
-  filterTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      setActiveRide(tab.dataset.rideTab);
-    });
-  });
-
-  // Spotlight Next Ride button
+  // Spotlight Next Ride
   spotNextBtn.addEventListener("click", () => {
     const current = RIDES.find((r) => r.id === activeRideId) || RIDES[0];
-    setActiveRide(current.nextId);
+    setActiveRide(current.nextId, true);
   });
 
-  // Spotlight Book on WhatsApp button
-  spotSelectBtn.addEventListener("click", () => {
+  // Spotlight Enquire directly on WhatsApp
+  spotEnquireBtn.addEventListener("click", () => {
     const current = RIDES.find((r) => r.id === activeRideId) || RIDES[0];
     const url = buildWhatsAppUrl({
       service: activeService,
@@ -321,18 +307,17 @@ document.addEventListener("DOMContentLoaded", () => {
     window.open(url, "_blank", "noopener,noreferrer");
   });
 
-  // Services cards select service & jump to booking widget
+  // Services grid cards pre-select & scroll smoothly to concierge form
   serviceCards.forEach((card) => {
     card.addEventListener("click", () => {
-      const svc = card.dataset.serviceCard;
-      setActiveService(svc);
+      setActiveService(card.dataset.serviceCard);
       document.getElementById("home").scrollIntoView({ behavior: "smooth" });
       setTimeout(() => pickupInput.focus({ preventScroll: true }), 420);
     });
   });
 
-  // Main MMT-style widget submit
-  bookingForm.addEventListener("submit", (event) => {
+  // Concierge form submit -> WhatsApp
+  conciergeForm.addEventListener("submit", (event) => {
     event.preventDefault();
     const url = buildWhatsAppUrl({
       service: activeService,
@@ -344,7 +329,63 @@ document.addEventListener("DOMContentLoaded", () => {
     window.open(url, "_blank", "noopener,noreferrer");
   });
 
-  // Initial state
+  // Mouse-follow subtle champagne glow on glass cards
+  document.querySelectorAll(".glow-card").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      card.style.setProperty("--mx", `${x}%`);
+      card.style.setProperty("--my", `${y}%`);
+    });
+  });
+
+  // Scroll header state & progress bar
+  function handleScroll() {
+    const y = window.scrollY;
+    header.classList.toggle("is-scrolled", y > 28);
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? Math.min(100, Math.max(0, (y / max) * 100)) : 0;
+    scrollProgressBar.style.width = `${pct}%`;
+  }
+
+  window.addEventListener("scroll", handleScroll, { passive: true });
+  handleScroll();
+
+  // Reveal & Section Active Nav Observer
+  const reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const revealObs = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -30px 0px" }
+    );
+    reveals.forEach((el) => revealObs.observe(el));
+
+    const secObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.dataset.section;
+          navLinks.forEach((link) => {
+            link.classList.toggle("is-active", link.dataset.nav === id);
+          });
+        });
+      },
+      { threshold: 0, rootMargin: "-35% 0px -55% 0px" }
+    );
+    document.querySelectorAll("[data-section]").forEach((s) => secObs.observe(s));
+  } else {
+    reveals.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  // Init
   setActiveService(activeService);
-  setActiveRide(activeRideId);
+  setActiveRide(activeRideId, false);
 });

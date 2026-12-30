@@ -8,397 +8,453 @@
     name="description"
     content="Kanchan Tour and Travels in Patna, Bihar. From a quick city pickup to a family road trip, find a ride that fits."
   />
-  <meta name="theme-color" content="#051329" />
+  <meta name="theme-color" content="#050C18" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- TOP DARK ATMOSPHERIC HERO + OVERLAPPING MAKEMYTRIP-STYLE BOOKING WIDGET -->
-  <header class="mmt-hero" id="home">
-    <div class="mmt-hero__bg" aria-hidden="true">
-      <img src="assets/hero-patna.jpg" alt="" class="mmt-hero__photo" />
-      <div class="mmt-hero__overlay"></div>
-    </div>
+  <!-- Subtle metallic gold scroll progress line -->
+  <div class="lux-progress" aria-hidden="true">
+    <span class="lux-progress__bar" id="scrollProgressBar"></span>
+  </div>
 
-    <!-- Top Navigation Bar -->
-    <div class="container mmt-topbar">
-      <a href="#home" class="mmt-brand" aria-label="Kanchan Tour and Travels Home">
-        <span class="mmt-brand__logo" aria-hidden="true">
+  <!-- FLOATING OBSIDIAN GLASS HEADER -->
+  <header class="lux-header" id="top">
+    <div class="container lux-header__inner">
+      <a href="#home" class="lux-brand" aria-label="Kanchan Tour and Travels Home">
+        <span class="lux-brand__emblem" aria-hidden="true">
           <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="64" height="64" rx="14" fill="#FFFFFF" />
-            <text x="32" y="13" text-anchor="middle" fill="#06224A" font-family="Plus Jakarta Sans, sans-serif" font-size="5.3" font-weight="700" letter-spacing="0.3">The Best Cab Service</text>
-            <path d="M21 19V44M21 31.5L36.5 19M27.5 26.5L40 44" stroke="#06224A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M18 19H24M18 44H24M37 44H43" stroke="#008CFF" stroke-width="2.2" stroke-linecap="round" />
-            <text x="32" y="54.5" text-anchor="middle" fill="#06224A" font-family="Plus Jakarta Sans, sans-serif" font-size="5.3" font-weight="800" letter-spacing="0.6">KANCHAN TRAVELS</text>
+            <rect width="64" height="64" rx="14" fill="#0A1629" />
+            <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="url(#goldRing)" stroke-width="1.5" />
+            <defs>
+              <linearGradient id="goldRing" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F2CF7E" />
+                <stop offset="100%" stop-color="#B88732" />
+              </linearGradient>
+            </defs>
+            <text x="32" y="13" text-anchor="middle" fill="#D4A853" font-family="Plus Jakarta Sans, sans-serif" font-size="5" font-weight="600" letter-spacing="0.4">The Best Cab Service</text>
+            <path d="M21 19V44M21 31.5L36.5 19M27.5 26.5L40 44" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18 19H24M18 44H24M37 44H43" stroke="#E8BE67" stroke-width="2" stroke-linecap="round" />
+            <text x="32" y="54.5" text-anchor="middle" fill="#F4EFE6" font-family="Plus Jakarta Sans, sans-serif" font-size="5.2" font-weight="700" letter-spacing="0.7">KANCHAN TRAVELS</text>
           </svg>
         </span>
-        <span class="mmt-brand__text">
-          <span class="mmt-brand__name">Kanchan Tour and Travels</span>
-          <span class="mmt-brand__loc">PATNA, BIHAR</span>
+        <span class="lux-brand__copy">
+          <span class="lux-brand__name">Kanchan Tour and Travels</span>
+          <span class="lux-brand__loc">PATNA, BIHAR</span>
         </span>
       </a>
 
-      <nav class="mmt-topnav" aria-label="Primary links">
-        <a href="#home" class="mmt-topnav__link">Home</a>
-        <a href="#fleet" class="mmt-topnav__link">Choose your ride</a>
-        <a href="#services" class="mmt-topnav__link">Our Services</a>
+      <nav class="lux-nav" aria-label="Primary navigation">
+        <a href="#home" class="lux-nav__link is-active" data-nav="home">Home</a>
+        <a href="#fleet" class="lux-nav__link" data-nav="fleet">Choose your ride</a>
+        <a href="#services" class="lux-nav__link" data-nav="services">Our Services</a>
+        <a href="#plan-trip" class="lux-nav__link" data-nav="plan-trip">Enquire</a>
       </nav>
 
-      <div class="mmt-topbar__cta">
-        <a href="tel:+917992214102" class="mmt-call-pill">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
+      <div class="lux-header__actions">
+        <a href="tel:+917992214102" class="lux-btn lux-btn--gold-outline">
           <span>Call to book</span>
+          <span class="lux-arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a
           href="https://wa.me/917992214102?text=Hello%20Kanchan%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20enquire%20about%20a%20ride%20in%20Patna."
           target="_blank"
           rel="noopener noreferrer"
-          class="mmt-wa-pill hide-sm"
+          class="lux-btn lux-btn--mint hide-sm"
         >
-          <span>Enquire on WhatsApp</span>
+          <span>WhatsApp</span>
         </a>
       </div>
     </div>
-
-    <!-- Hero Headline Block -->
-    <div class="container mmt-hero__copy">
-      <span class="mmt-hero__badge">CAR HIRE / PATNA</span>
-      <h1 class="mmt-hero__title">Your journey starts in Patna.</h1>
-      <p class="mmt-hero__subtitle">
-        From a quick city pickup to a family road trip, find a ride that fits.
-      </p>
-    </div>
-
-    <!-- FLOATING BOOKING WIDGET (Signature MMT Overlap Card) -->
-    <div class="container mmt-widget-wrap">
-      <!-- Floating Top Service Icon Tray -->
-      <div class="mmt-service-tray" role="tablist" aria-label="Our Services">
-        <button type="button" class="mmt-tray-item is-active" data-service="Local rides" role="tab" aria-selected="true">
-          <span class="mmt-tray-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
-          </span>
-          <span class="mmt-tray-label">Local rides</span>
-        </button>
-
-        <button type="button" class="mmt-tray-item" data-service="Airport transfers" role="tab" aria-selected="false">
-          <span class="mmt-tray-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
-          </span>
-          <span class="mmt-tray-label">Airport transfers</span>
-        </button>
-
-        <button type="button" class="mmt-tray-item" data-service="Railway station pickups" role="tab" aria-selected="false">
-          <span class="mmt-tray-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></svg>
-          </span>
-          <span class="mmt-tray-label">Railway pickups</span>
-        </button>
-
-        <button type="button" class="mmt-tray-item" data-service="Outstation travel" role="tab" aria-selected="false">
-          <span class="mmt-tray-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg>
-          </span>
-          <span class="mmt-tray-label">Outstation travel</span>
-        </button>
-
-        <button type="button" class="mmt-tray-item" data-service="Multi-day tours" role="tab" aria-selected="false">
-          <span class="mmt-tray-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          </span>
-          <span class="mmt-tray-label">Multi-day tours</span>
-        </button>
-
-        <button type="button" class="mmt-tray-item" data-service="Office and group travel" role="tab" aria-selected="false">
-          <span class="mmt-tray-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </span>
-          <span class="mmt-tray-label">Office &amp; group</span>
-        </button>
-      </div>
-
-      <!-- Main White Search Card -->
-      <form class="mmt-search-card" id="mmtBookingForm" novalidate>
-        <div class="mmt-search-top">
-          <span class="mmt-active-service-pill" id="activeServiceBadge">
-            Selected service: <strong>Local rides</strong>
-          </span>
-          <span class="mmt-search-prompt">
-            Tell us your pickup point, travel date and how many people are coming.
-          </span>
-        </div>
-
-        <div class="mmt-input-grid">
-          <label class="mmt-cell mmt-cell--wide">
-            <span class="mmt-cell__label">PICKUP POINT</span>
-            <input
-              type="text"
-              id="pickupInput"
-              class="mmt-cell__input"
-              placeholder="Patna, Bihar"
-              autocomplete="street-address"
-            />
-            <span class="mmt-cell__sub">Enter locality, station or airport</span>
-          </label>
-
-          <label class="mmt-cell">
-            <span class="mmt-cell__label">CHOOSE YOUR RIDE</span>
-            <select id="rideSelect" class="mmt-cell__select">
-              <option value="City Sedan (Dzire)">City Sedan — Dzire</option>
-              <option value="Family (Ertiga)">Family — Ertiga</option>
-              <option value="XL (Innova)">XL — Innova</option>
-              <option value="Prime XL (Innova Crysta)">Prime XL — Innova Crysta</option>
-              <option value="Prime SUV (Fortuner)">Prime SUV — Fortuner</option>
-            </select>
-            <span class="mmt-cell__sub" id="rideSubLabel">Sedan · Quick trips across town</span>
-          </label>
-
-          <label class="mmt-cell">
-            <span class="mmt-cell__label">TRAVEL DATE</span>
-            <input type="date" id="dateInput" class="mmt-cell__input mmt-cell__date" />
-            <span class="mmt-cell__sub" id="dateSubLabel">Select your journey date</span>
-          </label>
-
-          <label class="mmt-cell mmt-cell--narrow">
-            <span class="mmt-cell__label">PEOPLE</span>
-            <input
-              type="number"
-              id="peopleInput"
-              class="mmt-cell__input"
-              min="1"
-              max="30"
-              placeholder="4"
-            />
-            <span class="mmt-cell__sub">Travellers</span>
-          </label>
-        </div>
-
-        <!-- Quick Fleet Chips -->
-        <div class="mmt-quick-row">
-          <span class="mmt-quick-row__label">Quick pick ride:</span>
-          <div class="mmt-chip-group" id="widgetRideChips">
-            <button type="button" class="mmt-chip is-active" data-ride="city-sedan">City Sedan · Dzire</button>
-            <button type="button" class="mmt-chip" data-ride="family">Family · Ertiga</button>
-            <button type="button" class="mmt-chip" data-ride="xl">XL · Innova</button>
-            <button type="button" class="mmt-chip" data-ride="prime-xl">Prime XL · Innova Crysta</button>
-            <button type="button" class="mmt-chip" data-ride="prime-suv">Prime SUV · Fortuner</button>
-          </div>
-        </div>
-
-        <!-- Iconic Jutting Electric-Blue CTA Button -->
-        <div class="mmt-submit-wrap">
-          <button type="submit" class="mmt-primary-cta">
-            <span>ENQUIRE ON WHATSAPP</span>
-            <span aria-hidden="true">&rarr;</span>
-          </button>
-        </div>
-      </form>
-    </div>
   </header>
 
-  <main class="mmt-main">
-    <!-- SECTION 1: CHOOSE YOUR RIDE (MMT Elevated Cards with Real Vehicle Photos) -->
-    <section class="mmt-section" id="fleet">
-      <div class="container">
-        <div class="mmt-panel">
-          <div class="mmt-section-head">
-            <div>
-              <span class="mmt-kicker">CHOOSE YOUR RIDE</span>
-              <h2 class="mmt-h2">Find a ride that fits</h2>
-              <p class="mmt-sub">Tap a ride to explore it, or book straight on WhatsApp.</p>
-            </div>
+  <main>
+    <!-- SECTION 1: CINEMATIC HERO + DARK-GLASS CONCIERGE PLANNER -->
+    <section class="lux-hero" id="home" data-section="home">
+      <div class="lux-hero__bg" aria-hidden="true">
+        <img src="assets/hero-patna.jpg" alt="" class="lux-hero__photo" />
+        <div class="lux-hero__vignette"></div>
+        <div class="lux-hero__orb lux-hero__orb--gold"></div>
+        <div class="lux-hero__orb lux-hero__orb--blue"></div>
+      </div>
 
-            <div class="mmt-filter-tabs" role="tablist" aria-label="Filter vehicle category">
-              <button type="button" class="mmt-filter-tab is-active" data-ride-tab="city-sedan">City Sedan</button>
-              <button type="button" class="mmt-filter-tab" data-ride-tab="family">Family</button>
-              <button type="button" class="mmt-filter-tab" data-ride-tab="xl">XL</button>
-              <button type="button" class="mmt-filter-tab" data-ride-tab="prime-xl">Prime XL</button>
-              <button type="button" class="mmt-filter-tab" data-ride-tab="prime-suv">Prime SUV</button>
-            </div>
+      <div class="container lux-hero__grid">
+        <!-- Left Editorial Hero Copy -->
+        <div class="lux-hero__copy reveal is-visible">
+          <div class="lux-kicker-row">
+            <span class="lux-kicker-line" aria-hidden="true"></span>
+            <span class="lux-kicker">CAR HIRE &nbsp;/&nbsp; PATNA, BIHAR</span>
           </div>
 
-          <!-- Featured Active Ride Spotlight -->
-          <div class="mmt-spotlight" id="rideSpotlight">
-            <div class="mmt-spotlight__media">
-              <img id="spotImg" src="assets/car-dzire.jpg" alt="Dzire — City Sedan" />
-              <span class="mmt-spotlight__badge" id="spotCategory">SEDAN</span>
-            </div>
+          <h1 class="lux-hero__title">
+            Your journey<br />
+            starts in <em>Patna.</em>
+          </h1>
 
-            <div class="mmt-spotlight__content">
-              <div class="mmt-spotlight__top">
-                <div>
-                  <span class="mmt-featured-tag">Featured vehicle: <strong id="spotVehicle">Dzire</strong></span>
-                  <h3 class="mmt-spotlight__title" id="spotTitle">City Sedan</h3>
-                  <p class="mmt-spotlight__tagline" id="spotHeadline">A meeting across town? <span id="spotSubcopy">Get from your doorstep to your next appointment.</span></p>
-                </div>
-              </div>
+          <p class="lux-hero__subtitle">
+            From a quick city pickup to a family road trip, find a ride that fits.
+          </p>
 
-              <div class="mmt-usecases" id="spotUseCases">
-                <!-- Populated by script.js -->
-              </div>
-
-              <div class="mmt-spotlight__footer">
-                <p class="mmt-prompt-line">
-                  Tell us your pickup point, travel date and how many people are coming.
-                </p>
-                <div class="mmt-spotlight__actions">
-                  <button type="button" class="mmt-btn-blue" id="spotSelectBtn">
-                    <span>Book This Ride on WhatsApp</span>
-                    <span aria-hidden="true">&rarr;</span>
-                  </button>
-                  <button type="button" class="mmt-btn-outline" id="spotNextBtn">
-                    <span>Next ride: <strong id="spotNextLabel">Family</strong></span>
-                    <span aria-hidden="true">&rarr;</span>
-                  </button>
-                </div>
-              </div>
-            </div>
+          <div class="lux-hero__cta-row">
+            <a href="#fleet" class="lux-btn lux-btn--gold lux-btn--lg">
+              <span>Explore the Fleet</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#services" class="lux-btn lux-btn--glass lux-btn--lg">
+              <span>Our Services</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </a>
           </div>
 
-          <!-- All 5 Rides Visual Comparison Grid -->
-          <div class="mmt-fleet-grid" id="fleetGrid">
-            <!-- Cards injected cleanly by script.js -->
+          <!-- Quick Fleet Strip inside Hero -->
+          <div class="lux-hero__fleet-strip">
+            <span class="lux-strip-label">Available rides</span>
+            <div class="lux-strip-pills">
+              <button type="button" class="lux-mini-pill" data-jump-ride="city-sedan">City Sedan · Dzire</button>
+              <button type="button" class="lux-mini-pill" data-jump-ride="family">Family · Ertiga</button>
+              <button type="button" class="lux-mini-pill" data-jump-ride="xl">XL · Innova</button>
+              <button type="button" class="lux-mini-pill" data-jump-ride="prime-xl">Prime XL · Crysta</button>
+              <button type="button" class="lux-mini-pill" data-jump-ride="prime-suv">Prime SUV · Fortuner</button>
+            </div>
           </div>
+        </div>
+
+        <!-- Right Frosted Obsidian-Glass Concierge Booking Card -->
+        <div class="lux-concierge-wrap reveal reveal--delay-1">
+          <form class="lux-concierge glow-card" id="conciergeForm" novalidate>
+            <div class="lux-concierge__head">
+              <div>
+                <span class="lux-concierge__eyebrow">DIRECT WHATSAPP CONCIERGE</span>
+                <h2 class="lux-concierge__title">Ready to plan your trip?</h2>
+              </div>
+              <a href="tel:+917992214102" class="lux-concierge__tel">+91 79922 14102</a>
+            </div>
+
+            <p class="lux-concierge__prompt">
+              Tell us your pickup point, travel date and how many people are coming.
+            </p>
+
+            <!-- Service Pill Selector -->
+            <div class="lux-service-pills" role="tablist" aria-label="Choose a service">
+              <button type="button" class="lux-svc-pill is-active" data-service="Local rides" role="tab" aria-selected="true">Local rides</button>
+              <button type="button" class="lux-svc-pill" data-service="Airport transfers" role="tab" aria-selected="false">Airport transfers</button>
+              <button type="button" class="lux-svc-pill" data-service="Railway station pickups" role="tab" aria-selected="false">Railway station</button>
+              <button type="button" class="lux-svc-pill" data-service="Outstation travel" role="tab" aria-selected="false">Outstation</button>
+              <button type="button" class="lux-svc-pill" data-service="Multi-day tours" role="tab" aria-selected="false">Multi-day tours</button>
+              <button type="button" class="lux-svc-pill" data-service="Office and group travel" role="tab" aria-selected="false">Office &amp; group</button>
+            </div>
+
+            <div class="lux-form-grid">
+              <label class="lux-field lux-field--full">
+                <span class="lux-field__label">Pickup point</span>
+                <input
+                  type="text"
+                  id="pickupInput"
+                  placeholder="e.g. Patna Airport, Patna Junction, Boring Road"
+                  autocomplete="street-address"
+                />
+              </label>
+
+              <label class="lux-field">
+                <span class="lux-field__label">Travel date</span>
+                <input type="date" id="dateInput" />
+              </label>
+
+              <label class="lux-field">
+                <span class="lux-field__label">How many people</span>
+                <input type="number" id="peopleInput" min="1" max="30" placeholder="e.g. 4" />
+              </label>
+
+              <label class="lux-field lux-field--full">
+                <span class="lux-field__label">Choose your ride</span>
+                <select id="rideSelect">
+                  <option value="City Sedan (Dzire)">City Sedan — Dzire</option>
+                  <option value="Family (Ertiga)">Family — Ertiga</option>
+                  <option value="XL (Innova)">XL — Innova</option>
+                  <option value="Prime XL (Innova Crysta)">Prime XL — Innova Crysta</option>
+                  <option value="Prime SUV (Fortuner)">Prime SUV — Fortuner</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="lux-concierge__actions">
+              <button type="submit" class="lux-btn lux-btn--mint lux-btn--full">
+                <span>Enquire on WhatsApp</span>
+                <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <a href="tel:+917992214102" class="lux-btn lux-btn--glass lux-btn--full">
+                <span>Call +91 79922 14102</span>
+              </a>
+            </div>
+          </form>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: OUR SERVICES (MMT Offering Cards Grid) -->
-    <section class="mmt-section mmt-section--tight-top" id="services">
+    <!-- SECTION 2: THE FLEET STAGE (Dark Obsidian Luxury Showcase) -->
+    <section class="lux-fleet-section" id="fleet" data-section="fleet">
       <div class="container">
-        <div class="mmt-panel">
-          <div class="mmt-section-head">
-            <div>
-              <span class="mmt-kicker">OUR SERVICES</span>
-              <h2 class="mmt-h2">Where are you headed?</h2>
-              <p class="mmt-sub">Tap a service to start a WhatsApp enquiry, or choose a ride above.</p>
+        <div class="lux-section-head reveal">
+          <div>
+            <div class="lux-kicker-row">
+              <span class="lux-kicker-line" aria-hidden="true"></span>
+              <span class="lux-kicker">CHOOSE YOUR RIDE</span>
             </div>
-            <a href="tel:+917992214102" class="mmt-link-action">
-              <span>Call +91 79922 14102</span>
-              <span aria-hidden="true">&rarr;</span>
-            </a>
+            <h2 class="lux-h2 lux-h2--light">Curated for every Patna &amp; outstation journey</h2>
+          </div>
+          <p class="lux-head-note">Tap a ride to explore it</p>
+        </div>
+
+        <!-- 2-Column Interactive Stage -->
+        <div class="lux-stage reveal">
+          <!-- Left Tier Rail -->
+          <div class="lux-tier-rail" role="tablist" aria-label="Vehicle tiers">
+            <button type="button" class="lux-tier-item is-active" data-ride="city-sedan" role="tab" aria-selected="true">
+              <span class="lux-tier-num">01</span>
+              <span class="lux-tier-info">
+                <strong>City Sedan</strong>
+                <span>Sedan &middot; Dzire</span>
+              </span>
+              <span class="lux-tier-tag">Quick trips across town</span>
+              <span class="lux-tier-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="lux-tier-item" data-ride="family" role="tab" aria-selected="false">
+              <span class="lux-tier-num">02</span>
+              <span class="lux-tier-info">
+                <strong>Family</strong>
+                <span>Compact MPV &middot; Ertiga</span>
+              </span>
+              <span class="lux-tier-tag">Everyday family outings</span>
+              <span class="lux-tier-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="lux-tier-item" data-ride="xl" role="tab" aria-selected="false">
+              <span class="lux-tier-num">03</span>
+              <span class="lux-tier-info">
+                <strong>XL</strong>
+                <span>Large MPV &middot; Innova</span>
+              </span>
+              <span class="lux-tier-tag">Group trips and longer routes</span>
+              <span class="lux-tier-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="lux-tier-item" data-ride="prime-xl" role="tab" aria-selected="false">
+              <span class="lux-tier-num">04</span>
+              <span class="lux-tier-info">
+                <strong>Prime XL</strong>
+                <span>Premium MPV &middot; Innova Crysta</span>
+              </span>
+              <span class="lux-tier-tag">Extra comfort on long drives</span>
+              <span class="lux-tier-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button type="button" class="lux-tier-item" data-ride="prime-suv" role="tab" aria-selected="false">
+              <span class="lux-tier-num">05</span>
+              <span class="lux-tier-info">
+                <strong>Prime SUV</strong>
+                <span>SUV &middot; Fortuner</span>
+              </span>
+              <span class="lux-tier-tag">A higher view of the road</span>
+              <span class="lux-tier-arrow" aria-hidden="true">&rarr;</span>
+            </button>
           </div>
 
-          <div class="mmt-services-grid">
-            <button type="button" class="mmt-service-card" data-service-card="Local rides">
-              <div class="mmt-service-card__head">
-                <span class="mmt-service-num">01</span>
-                <span class="mmt-service-pill">Patna City</span>
+          <!-- Right Cinematic Vehicle Spotlight -->
+          <article class="lux-spotlight glow-card" id="rideSpotlight" aria-live="polite">
+            <div class="lux-spotlight__media">
+              <img id="spotImg" src="assets/car-dzire.jpg" alt="Dzire — City Sedan" />
+              <div class="lux-spotlight__scrim" aria-hidden="true"></div>
+              <div class="lux-spotlight__badges">
+                <span class="lux-pill-dark" id="spotCategory">SEDAN</span>
+                <span class="lux-pill-gold">Featured vehicle: <strong id="spotVehicle">Dzire</strong></span>
               </div>
-              <h3 class="mmt-service-card__title">Local rides</h3>
-              <p class="mmt-service-card__desc">
-                From your front door to appointments, shops and family visits.
-              </p>
-              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
-            </button>
+            </div>
 
-            <button type="button" class="mmt-service-card" data-service-card="Airport transfers">
-              <div class="mmt-service-card__head">
-                <span class="mmt-service-num">02</span>
-                <span class="mmt-service-pill">Flight Pickups</span>
+            <div class="lux-spotlight__body">
+              <div class="lux-spotlight__header">
+                <div>
+                  <h3 class="lux-spotlight__title" id="spotTitle">City Sedan</h3>
+                  <p class="lux-spotlight__headline" id="spotHeadline">
+                    A meeting across town? <span id="spotSubcopy">Get from your doorstep to your next appointment.</span>
+                  </p>
+                </div>
               </div>
-              <h3 class="mmt-service-card__title">Airport transfers</h3>
-              <p class="mmt-service-card__desc">
-                Plan a pickup around your flight and leave room for your bags.
-              </p>
-              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
-            </button>
 
-            <button type="button" class="mmt-service-card" data-service-card="Railway station pickups">
-              <div class="mmt-service-card__head">
-                <span class="mmt-service-num">03</span>
-                <span class="mmt-service-pill">Train Arrivals</span>
+              <div class="lux-usecases" id="spotUseCases">
+                <!-- 3 use-cases injected dynamically -->
               </div>
-              <h3 class="mmt-service-card__title">Railway station pickups</h3>
-              <p class="mmt-service-card__desc">
-                Step off the train and head straight to your destination.
-              </p>
-              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
-            </button>
 
-            <button type="button" class="mmt-service-card" data-service-card="Outstation travel">
-              <div class="mmt-service-card__head">
-                <span class="mmt-service-num">04</span>
-                <span class="mmt-service-pill">One-Way / Return</span>
+              <div class="lux-spotlight__footer">
+                <p class="lux-prompt">
+                  Tell us your pickup point, travel date and how many people are coming.
+                </p>
+                <div class="lux-spotlight__btns">
+                  <button type="button" class="lux-btn lux-btn--glass" id="spotNextBtn">
+                    <span>Next ride / <strong id="spotNextLabel">Family</strong></span>
+                    <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+                  </button>
+                  <button type="button" class="lux-btn lux-btn--mint" id="spotEnquireBtn">
+                    <span>Enquire on WhatsApp</span>
+                    <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+                  </button>
+                </div>
               </div>
-              <h3 class="mmt-service-card__title">Outstation travel</h3>
-              <p class="mmt-service-card__desc">
-                Explore Bihar and beyond on a one-way or return journey.
-              </p>
-              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
-            </button>
+            </div>
+          </article>
+        </div>
 
-            <button type="button" class="mmt-service-card" data-service-card="Multi-day tours">
-              <div class="mmt-service-card__head">
-                <span class="mmt-service-num">05</span>
-                <span class="mmt-service-pill">Custom Stops</span>
-              </div>
-              <h3 class="mmt-service-card__title">Multi-day tours</h3>
-              <p class="mmt-service-card__desc">
-                Add the stops you want and set your own pace.
-              </p>
-              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
-            </button>
+        <!-- 5-Vehicle Visual Gallery Strip -->
+        <div class="lux-gallery-strip reveal" id="fleetGallery">
+          <!-- Cards populated by script.js -->
+        </div>
+      </div>
+    </section>
 
-            <button type="button" class="mmt-service-card" data-service-card="Office and group travel">
-              <div class="mmt-service-card__head">
-                <span class="mmt-service-num">06</span>
-                <span class="mmt-service-pill">Team Travel</span>
-              </div>
-              <h3 class="mmt-service-card__title">Office and group travel</h3>
-              <p class="mmt-service-card__desc">
-                Bring colleagues together for meetings, events and field visits.
-              </p>
-              <span class="mmt-service-card__cta">Enquire on WhatsApp &rarr;</span>
-            </button>
+    <!-- SECTION 3: OUR SERVICES (Warm Ivory Editorial Contrast Section) -->
+    <section class="lux-services-section" id="services" data-section="services">
+      <div class="container">
+        <div class="lux-section-head reveal">
+          <div>
+            <div class="lux-kicker-row">
+              <span class="lux-kicker-line lux-kicker-line--dark" aria-hidden="true"></span>
+              <span class="lux-kicker lux-kicker--dark">OUR SERVICES</span>
+            </div>
+            <h2 class="lux-h2 lux-h2--dark">Where are you headed?</h2>
+            <p class="lux-lead-dark">
+              Tap a service to start a WhatsApp enquiry, or choose a ride above.
+            </p>
           </div>
+
+          <a href="tel:+917992214102" class="lux-btn lux-btn--dark-outline">
+            <span>Call +91 79922 14102</span>
+            <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="lux-services-grid">
+          <button type="button" class="lux-service-card reveal" data-service-card="Local rides">
+            <span class="lux-service-card__num">01</span>
+            <h3 class="lux-service-card__title">Local rides</h3>
+            <p class="lux-service-card__desc">
+              From your front door to appointments, shops and family visits.
+            </p>
+            <span class="lux-service-card__link">
+              <span>Enquire on WhatsApp</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </span>
+          </button>
+
+          <button type="button" class="lux-service-card reveal" data-service-card="Airport transfers">
+            <span class="lux-service-card__num">02</span>
+            <h3 class="lux-service-card__title">Airport transfers</h3>
+            <p class="lux-service-card__desc">
+              Plan a pickup around your flight and leave room for your bags.
+            </p>
+            <span class="lux-service-card__link">
+              <span>Enquire on WhatsApp</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </span>
+          </button>
+
+          <button type="button" class="lux-service-card reveal" data-service-card="Railway station pickups">
+            <span class="lux-service-card__num">03</span>
+            <h3 class="lux-service-card__title">Railway station pickups</h3>
+            <p class="lux-service-card__desc">
+              Step off the train and head straight to your destination.
+            </p>
+            <span class="lux-service-card__link">
+              <span>Enquire on WhatsApp</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </span>
+          </button>
+
+          <button type="button" class="lux-service-card reveal" data-service-card="Outstation travel">
+            <span class="lux-service-card__num">04</span>
+            <h3 class="lux-service-card__title">Outstation travel</h3>
+            <p class="lux-service-card__desc">
+              Explore Bihar and beyond on a one-way or return journey.
+            </p>
+            <span class="lux-service-card__link">
+              <span>Enquire on WhatsApp</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </span>
+          </button>
+
+          <button type="button" class="lux-service-card reveal" data-service-card="Multi-day tours">
+            <span class="lux-service-card__num">05</span>
+            <h3 class="lux-service-card__title">Multi-day tours</h3>
+            <p class="lux-service-card__desc">
+              Add the stops you want and set your own pace.
+            </p>
+            <span class="lux-service-card__link">
+              <span>Enquire on WhatsApp</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </span>
+          </button>
+
+          <button type="button" class="lux-service-card reveal" data-service-card="Office and group travel">
+            <span class="lux-service-card__num">06</span>
+            <h3 class="lux-service-card__title">Office and group travel</h3>
+            <p class="lux-service-card__desc">
+              Bring colleagues together for meetings, events and field visits.
+            </p>
+            <span class="lux-service-card__link">
+              <span>Enquire on WhatsApp</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </span>
+          </button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- DARK MAKEMYTRIP-STYLE FOOTER -->
-  <footer class="mmt-footer">
+  <!-- SECTION 4: OBSIDIAN LUXURY FOOTER -->
+  <footer class="lux-footer" id="plan-trip" data-section="plan-trip">
     <div class="container">
-      <div class="mmt-footer__card">
-        <div>
-          <span class="mmt-footer__kicker">KANCHAN TOUR AND TRAVELS · PATNA, BIHAR</span>
-          <h2 class="mmt-footer__title">Ready to plan your trip?</h2>
-          <p class="mmt-footer__sub">
+      <div class="lux-footer__panel glow-card reveal">
+        <div class="lux-footer__left">
+          <span class="lux-kicker">KANCHAN TOUR AND TRAVELS &middot; PATNA, BIHAR</span>
+          <h2 class="lux-footer__title">Ready to plan your trip?</h2>
+          <p class="lux-footer__sub">
             Tell us your pickup point, travel date and how many people are coming.
           </p>
         </div>
 
-        <div class="mmt-footer__actions">
-          <a href="tel:+917992214102" class="mmt-footer__phone">+91 79922 14102</a>
-          <div class="mmt-footer__btns">
-            <a href="tel:+917992214102" class="mmt-btn-light">Call to book &rarr;</a>
+        <div class="lux-footer__right">
+          <a href="tel:+917992214102" class="lux-footer__phone">+91 79922 14102</a>
+          <div class="lux-footer__btns">
+            <a href="tel:+917992214102" class="lux-btn lux-btn--gold-outline lux-btn--lg">
+              <span>Call to book</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
+            </a>
             <a
               href="https://wa.me/917992214102?text=Hello%20Kanchan%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20enquire%20about%20a%20ride%20in%20Patna."
               target="_blank"
               rel="noopener noreferrer"
-              class="mmt-btn-wa"
+              class="lux-btn lux-btn--mint lux-btn--lg"
+              id="footerWaBtn"
             >
-              Enquire on WhatsApp &rarr;
+              <span>Enquire on WhatsApp</span>
+              <span class="lux-arrow" aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>
       </div>
 
-      <div class="mmt-footer__bottom">
+      <div class="lux-footer__bottom">
         <span>Kanchan Tour and Travels &middot; Patna, Bihar</span>
-        <a href="#home">Back to top &uarr;</a>
+        <a href="#top">Back to top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- Sticky Mobile Thumb Bar -->
+  <!-- Mobile Sticky Obsidian Glass Bar -->
   <div class="mobile-sticky-bar" aria-label="Quick contact actions">
     <a href="tel:+917992214102" class="mobile-bar-btn mobile-bar-btn--call">Call to book</a>
     <a
